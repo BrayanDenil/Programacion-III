@@ -1,0 +1,39 @@
+<div class="legend">
+  <span><i class="box libre"></i> Libre</span>
+  <span><i class="box bloqueado"></i> Bloqueado</span>
+  <span><i class="box reservado"></i> Reservado</span>
+  <span><i class="box vendido"></i> Vendido</span>
+  <span><i class="box seleccionado"></i> Seleccionado</span>
+</div>
+
+<div class="aircraft">
+  <div class="nose">Frente del avión</div>
+
+  <div class="aircraft-row" *ngFor="let row of rows">
+    <div class="row-number">{{ row.fila }}</div>
+
+    <div class="seat-side left">
+      <button *ngFor="let seat of row.left"
+              [class]="getSeatClass(seat)"
+              (click)="selectSeat(seat)"
+              [title]="seat.codigo">
+        {{ seat.columna }}
+        <span class="icon" *ngIf="seat.esSalidaEmergencia">🚪</span>
+        <span class="icon" *ngIf="seat.esAccesible">♿</span>
+      </button>
+    </div>
+
+    <div class="aisle"></div>
+
+    <div class="seat-side right">
+      <button *ngFor="let seat of row.right"
+              [class]="getSeatClass(seat)"
+              (click)="selectSeat(seat)"
+              [title]="seat.codigo">
+        {{ seat.columna }}
+        <span class="icon" *ngIf="seat.esSalidaEmergencia">🚪</span>
+        <span class="icon" *ngIf="seat.esAccesible">♿</span>
+      </button>
+    </div>
+  </div>
+</div>

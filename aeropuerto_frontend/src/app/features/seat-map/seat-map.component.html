@@ -1,0 +1,33 @@
+<div class="seat-map-wrapper">
+  <div class="legend">
+    <div><span class="box free"></span> Libre</div>
+    <div><span class="box reserved"></span> Reservado</div>
+    <div><span class="box sold"></span> Vendido</div>
+    <div><span class="box selected"></span> Seleccionado</div>
+  </div>
+
+  <div class="screen">Cabina del avión</div>
+
+  <div *ngIf="loading" class="info">Cargando asientos...</div>
+  <div *ngIf="error" class="error">{{ error }}</div>
+
+  <div class="rows" *ngIf="!loading && !error">
+    <div class="row" *ngFor="let row of groupedRows">
+      <div class="row-label">{{ row.fila }}</div>
+
+      <button
+        *ngFor="let seat of row.seats"
+        type="button"
+        [class]="getSeatClass(seat)"
+        (click)="selectSeat(seat)">
+        {{ seat.columna }}
+      </button>
+    </div>
+  </div>
+
+  <div class="selected-info" *ngIf="selectedSeat">
+    Asiento seleccionado: <strong>{{ selectedSeat.codigo }}</strong>
+    - {{ selectedSeat.clase }}
+    - {{ selectedSeat.tipoUbicacion }}
+  </div>
+</div>

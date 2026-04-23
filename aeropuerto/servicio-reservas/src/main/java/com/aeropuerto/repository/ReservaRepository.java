@@ -1,0 +1,10 @@
+package com.aeropuerto.repository;
+
+import com.aeropuerto.entity.Reserva;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import java.util.List;
+
+public interface ReservaRepository extends JpaRepository<Reserva, Long> {
+    List<Reserva> findByIdUsuario(Long idUsuario);
+}

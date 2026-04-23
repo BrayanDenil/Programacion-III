@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="abordaje-service" />
+        <module name="servicio-equipaje" />
+        <module name="servicio-pagos" />
+        <module name="Servicio-Bitacora" />
+        <module name="bitacora-service" />
+        <module name="servicio-vuelos" />
+        <module name="servicio-pagos (1)" />
+        <module name="servicio-pagos (2)" />
+        <module name="servicio-reportes" />
+        <module name="servicio-abordaje" />
+        <module name="vuelos-service" />
+      </profile>
+      <profile name="Annotation profile for aeropuerto-parent" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.32/lombok-1.18.32.jar" />
+        </processorPath>
+        <module name="api-gateway" />
+        <module name="servicio-reservas" />
+        <module name="eureka-server" />
+        <module name="servicio-autenticacion" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="servicio-aerolinea" target="17" />
+      <module name="servicio-aeropuerto" target="17" />
+      <module name="servicio-tripulacion" target="17" />
+      <module name="sevice" target="17" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="Servicio-Bitacora" options="-parameters" />
+      <module name="abordaje-service" options="-parameters" />
+      <module name="api-gateway" options="" />
+      <module name="bitacora-service" options="-parameters" />
+      <module name="eureka-server" options="" />
+      <module name="servicio-abordaje" options="-parameters" />
+      <module name="servicio-aerolinea" options="" />
+      <module name="servicio-aeropuerto" options="" />
+      <module name="servicio-autenticacion" options="" />
+      <module name="servicio-equipaje" options="-parameters" />
+      <module name="servicio-pagos" options="-parameters" />
+      <module name="servicio-pagos (1)" options="-parameters" />
+      <module name="servicio-pagos (2)" options="-parameters" />
+      <module name="servicio-reportes" options="-parameters" />
+      <module name="servicio-reservas" options="" />
+      <module name="servicio-tripulacion" options="" />
+      <module name="servicio-vuelos" options="-parameters" />
+      <module name="sevice" options="" />
+      <module name="vuelos-service" options="-parameters" />
+    </option>
+  </component>
+</project>

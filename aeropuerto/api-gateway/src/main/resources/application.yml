@@ -1,0 +1,50 @@
+server:
+  port: 8090
+
+spring:
+  application:
+    name: api-gateway
+  cloud:
+    gateway:
+      routes:
+        - id: auth-service
+          uri: lb://servicio-autenticacion
+          predicates:
+            - Path=/api/auth/**
+        - id: vuelos-service
+          uri: lb://servicio-vuelos
+          predicates:
+            - Path=/api/vuelos/**
+        - id: reservas-service
+          uri: lb://servicio-reservas
+          predicates:
+            - Path=/api/reservas/**,/api/boletos/**
+        - id: vuelos-service-extra
+          uri: lb://servicio-vuelos
+          predicates:
+            - Path=/api/aerolineas/**,/api/aeropuertos/**,/api/aviones/**,/api/clases/**,/api/tipos-ubicacion/**
+        - id: abordaje-service
+          uri: lb://servicio-abordaje
+          predicates:
+            - Path=/api/abordaje/**
+        - id: equipaje-service
+          uri: lb://servicio-equipaje
+          predicates:
+            - Path=/api/equipaje/**
+        - id: pagos-service
+          uri: lb://servicio-pagos
+          predicates:
+            - Path=/api/pagos/**
+        - id: reportes-service
+          uri: lb://servicio-reportes
+          predicates:
+            - Path=/api/reportes/**
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+
+app:
+  jwt:
+    secret: "MTIzNDU2Nzg5MDEyMzQ1Njc4OTAxMjM0NTY3ODkwMTIzNDU2Nzg5MDEyMzQ="

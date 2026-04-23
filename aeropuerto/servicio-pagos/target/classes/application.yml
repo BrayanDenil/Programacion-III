@@ -1,0 +1,29 @@
+server:
+  port: 8084
+
+spring:
+  application:
+    name: servicio-pagos
+  datasource:
+    url: jdbc:postgresql://localhost:5432/Aerolinea
+    username: postgres
+    password: 1234
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: none
+    show-sql: true
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+
+jwt:
+  secret: "claveSecretaSuperSeguraClaveSecretaSuperSegura123"
+
+services:
+  reservas:
+    url: http://localhost:8083
+  bitacora:
+    url: http://localhost:8088

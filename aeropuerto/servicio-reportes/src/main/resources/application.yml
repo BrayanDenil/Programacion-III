@@ -1,0 +1,22 @@
+server:
+  port: 8087
+
+spring:
+  application:
+    name: servicio-reportes
+
+app:
+  jwt:
+    secret: "MTIzNDU2Nzg5MDEyMzQ1Njc4OTAxMjM0NTY3ODkwMTIzNDU2Nzg5MDEyMzQ="
+
+services:
+  vuelos:
+    url: http://localhost:8082
+  reservas:
+    url: http://localhost:8083
+  pagos:
+    url: http://localhost:8084
+  abordaje:
+    url: http://localhost:8085
+  equipaje:
+    url: http://localhost:8086

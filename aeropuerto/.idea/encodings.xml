@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/Servicio-Bitacora/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Servicio-Bitacora/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/api-gateway/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/api-gateway/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/eureka-server/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/eureka-server/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/servicio-abordaje/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/servicio-abordaje/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/servicio-aerolinea/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/servicio-aerolinea/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/servicio-aeropuerto/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/servicio-aeropuerto/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/servicio-autenticacion/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/servicio-autenticacion/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/servicio-equipaje/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/servicio-equipaje/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/servicio-pagos/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/servicio-pagos/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/servicio-reportes/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/servicio-reportes/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/servicio-reservas/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/servicio-reservas/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/servicio-tripulacion/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/servicio-tripulacion/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/servicio-usuarios/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/servicio-usuarios/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/servicio-vuelos/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/servicio-vuelos/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/resources" charset="UTF-8" />
+  </component>
+</project>
